@@ -1,13 +1,13 @@
 {% set name = "ml-insights" %}
-{% set version = "1.1.0" %}
+{% set version = "1.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ml_insights-{{ version }}.tar.gz
-  sha256: 3d76c214c0897e7b4f75dedf87ccc27fc61a9a4e1ce75ec3b16c0d785fceda87
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ml_insights-{{ version }}.tar.gz
+  sha256: 1c03fe7e817fe43f757d33f61a7fc2059f487a6e7fa51f3a610f255a3ca3769d
 
 build:
   number: 0
